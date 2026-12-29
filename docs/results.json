@@ -1,0 +1,77 @@
+{
+ "what": "AP50 on public sheets from projects not used in training; answers drawn by an AI labeller, not checked by a person",
+ "sheets": 136,
+ "projects": 68,
+ "answer_boxes": {
+  "title_block": 209,
+  "drawing": 436,
+  "table": 135,
+  "notes": 313,
+  "legend": 50,
+  "abbreviation": 8
+ },
+ "version_1": {
+  "map50": 0.3665,
+  "range_95": [
+   0.325,
+   0.427
+  ],
+  "ap50": {
+   "legend": 0.5435,
+   "table": 0.48,
+   "notes": 0.4055,
+   "drawing": 0.2644,
+   "abbreviation": 0.1271,
+   "title_block": 0.3786
+  },
+  "at_default": {
+   "conf": 0.25,
+   "found": 0.384,
+   "right": 0.469
+  }
+ },
+ "version_2": {
+  "map50": 0.8111,
+  "range_95": [
+   0.759,
+   0.865
+  ],
+  "ap50": {
+   "legend": 0.8316,
+   "table": 0.7587,
+   "notes": 0.8495,
+   "drawing": 0.9616,
+   "abbreviation": 0.8108,
+   "title_block": 0.654
+  },
+  "at_default": {
+   "conf": 0.4,
+   "found": 0.77,
+   "right": 0.858
+  }
+ },
+ "version_2_fast": {
+  "map50": 0.7722,
+  "range_95": [
+   0.718,
+   0.836
+  ],
+  "ap50": {
+   "legend": 0.7746,
+   "table": 0.649,
+   "notes": 0.8443,
+   "drawing": 0.965,
+   "abbreviation": 0.7199,
+   "title_block": 0.6805
+  },
+  "at_default": {
+   "conf": 0.4,
+   "found": 0.778,
+   "right": 0.796
+  }
+ },
+ "map50_at_overlap_0_1": {
+  "version_1": 0.562,
+  "version_2": 0.889
+ }
+}

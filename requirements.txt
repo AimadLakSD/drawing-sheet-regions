@@ -1,6 +1,11 @@
-doclayout-yolo==0.0.4
-huggingface_hub  # doclayout-yolo imports it but does not list it
-torch>=2.0.1
-pymupdf>=1.24
+rfdetr==1.14.0
+timm>=1.0.20
+torch>=2.4
+pymupdf>=1.24.3
 pillow>=10.1
 numpy
+certifi
+# text reading: Apple's own reader on a Mac, RapidOCR elsewhere
+pyobjc-framework-Vision; sys_platform == "darwin"
+rapidocr==3.10.1; sys_platform != "darwin"
+onnxruntime; sys_platform != "darwin"

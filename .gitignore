@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 out/
 .DS_Store
+# downloaded on the first run from the release page
+weights/*.pth
+weights/*.npz
